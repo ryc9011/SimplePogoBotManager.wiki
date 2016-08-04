@@ -13,8 +13,8 @@ Download SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/Si
 
 
 
-<a name="v2"></a> (8/3/16)
-### V2 - Multiple Account Support
+<a name="v2"></a>
+### V2 - Multiple Account Support (8/3/16)
 * readme.txt minor text fixes
 * updated config.bat for multiple accounts
 * updated PogoBotManager.bat for multiple accounts
