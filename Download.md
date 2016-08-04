@@ -1,4 +1,4 @@
-Download SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/SimplePogoBotManager/archive/master.zip)**.
+Download the last version of SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/SimplePogoBotManager/archive/master.zip)**.
 No installation required -- just extract the Zip file to somewhere convenient and don't rename any of the files.
 
 <a name="v3"></a>
