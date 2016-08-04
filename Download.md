@@ -1,5 +1,11 @@
 Download SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/SimplePogoBotManager/archive/master.zip)**
 
+<a name="v2-2"></a>
+### v2.2 - Small bug fix
+* Temporarily removed support for directories with spaces in between. Will work on a fix/workaround shortly.
+
+
+
 <a name="v2-1"></a>
 ### V2.1 - Major bug fix
 * Program should now work as intended
