@@ -1,5 +1,6 @@
 Download SimplePogoBotManager here.
 
+`<a name=v2></a>`
 ### V2 - Multiple Account Support
 * readme.txt minor text fixes
 * updated config.bat for multiple accounts
