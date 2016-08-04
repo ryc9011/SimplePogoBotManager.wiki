@@ -1,1 +1,6 @@
 Download SimplePogoBotManager here.
+
+### V2 - Multiple Account Support
+* readme.txt minor text fixes
+* updated config.bat for multiple accounts
+* updated PogoBotManager.bat for multiple accounts
