@@ -1,8 +1,9 @@
-Download the last version of SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/SimplePogoBotManager/archive/master.zip)**.
+Download the latest STABLE release of SimplePogoBotManager by **[CLICKING HERE](https://github.com/ryc9011/SimplePogoBotManager/archive/master.zip)**.
 No installation required -- just extract the Zip file to somewhere convenient and don't rename any of the files.
 
 <a name="v3"></a>
 ### V3 - No more user input (8/3/16)
+**Current stable release**
 * Annoyed by having to fill out your info each time? No more! The program now gets all your info from config.bat
 * Cleaned up code to be more readable and organized
 * Restructured config.bat and added comments to make it easier to fill out
@@ -11,6 +12,7 @@ No installation required -- just extract the Zip file to somewhere convenient an
 
 <a name="v2-2"></a>
 ### V2.2 - Small bug fix (8/3/16)
+_This release and all versions before it are basically beta versions and are not available for download._
 * Temporarily removed support for directories with spaces in between. Will work on a fix/workaround shortly.
 
 
