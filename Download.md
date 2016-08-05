@@ -12,7 +12,7 @@ No installation required -- just extract the Zip file to somewhere convenient an
 
 <a name="v2-2"></a>
 ### V2.2 - Small bug fix (8/3/16)
-_This release and all versions before it are basically beta versions and are not available for download._
+_This release and all versions before it are basically beta tests and are not available for download._
 * Temporarily removed support for directories with spaces in between. Will work on a fix/workaround shortly.
 
 
