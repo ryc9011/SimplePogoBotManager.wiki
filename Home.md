@@ -1,4 +1,4 @@
-EDIT 8/12/16: Program not longer in use, see README.txt
+EDIT 8/12/16: Program no longer in use, see README.txt
 
 Welcome to the SimplePogoBotManager wiki!
 
